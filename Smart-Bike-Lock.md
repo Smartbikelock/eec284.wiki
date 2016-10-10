@@ -23,6 +23,12 @@ A smartphone app is required to detect whether the user is away from the bike. B
 ##Temporary Goal
 Finish a prototype circuit with Arduino that demonstrates the basic functions described above, without the mechanical implementation of the key and keyhole. Finish the accompanying Android app with simplest UI. If the circuit can detect whether the tags are moved away from the reader, and the smartphone is out of range when the bike is not locked or the key is not removed, and alarms in all these situations, then the goal is met and the design is successful.
 
+##Resources Needed
+-Arduino UNO
+-Mifare MFRC522 RFID Reader
+-13.56MHz RFID/NFC Tags
+-BLE NRF8001 
+
 ## Related Products
 ###Linka Lock http://linkalock.com
 Automatically unlock when you are near the bike. However, the lock doesn't lock the bike to any fixed structure like a rack or a traffic sign, so the bike can be easily stolen as a whole.
