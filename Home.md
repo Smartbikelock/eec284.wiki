@@ -16,7 +16,11 @@ As tags should be small and convenient, we plan to use active reader - passive t
 As the distance between reader(U-Lock) and tags(four parts) is approximate 10cm to 50 cm, RFID tags with frequency of 13.56MHZ are considered to be appropriate for our design. 
 
 ## Auto-Lock when leaving 
+When hurrying to classroom, you may forget to lock your bike. There's high possibility that you will find your bike lost after your class. If the bike can be locked automatically, you can leave without any worry.
+
 When we embed BLE inside the U-Lock, the bluetooth communication between U-Lock and smart phone will be shut down when we are leaving our bikes for a long distance. The lock can be designed to lock automatically when the bluetooth communication is over.
 
 ## Record position when parking 
-At the time of ending of bluetooth communication  
+After several classes, some students may confuse, where I parked my bike? A record of parking position will be helpful in this situation.
+
+Once bluetooth communication between the U-Lock and the smartphone is over, the last position of bike will be recorded by using the GPS data in the smartphone.
