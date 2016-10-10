@@ -2,7 +2,7 @@
 
 ## Motivation
 
-As lots of bikes were stolen, we aim to created a smart bike lock that helps resolve the problem.
+As lots of bikes were stolen, our group aim to design a smart bike lock that helps resolve the problem.
 
 ## Basic Functions
 
