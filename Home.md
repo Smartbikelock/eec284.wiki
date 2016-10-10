@@ -15,6 +15,8 @@ As tags should be small and convenient, we plan to use active reader - passive t
 
 As the distance between reader(U-Lock) and tags(four parts) is approximate 10cm to 50 cm, RFID tags with frequency of 13.56MHZ are considered to be appropriate for our design. 
 
+RF reader(Arduino) will be embedded in U-Lock, tags can be designed as reflective stripes installed on wheels and body.
+
 ## Auto-Lock when leaving 
 When hurrying to classroom, you may forget to lock your bike. There's high possibility that you will find your bike lost after your class. If the bike can be locked automatically, you can leave without any worry.
 
