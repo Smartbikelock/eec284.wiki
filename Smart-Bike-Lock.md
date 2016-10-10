@@ -25,8 +25,11 @@ Finish a prototype circuit with Arduino that demonstrates the basic functions de
 
 ##Resources Needed
 -Arduino UNO
+
 -Mifare MFRC522 RFID Reader
+
 -13.56MHz RFID/NFC Tags
+
 -BLE NRF8001 
 
 ## Related Products
