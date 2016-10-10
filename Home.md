@@ -11,19 +11,19 @@ Thanks to the invention of U-locks, most of bikes are not stolen as a whole. Usu
 Since a U-Lock which locks the frame to a rack is usually hard to break, it can generate an alarm when it can't detect the existence of other three parts.
 
 ### Alarm when rider leaves the bike unlocked
-When in a hurry, riders may forget to lock their bikes, which leaves thieves good chances. It will be great if the lock can remind its rider in this case.
+When in a hurry, riders may forget to lock their bikes, which leaves thieves good chances. It will be great if the lock can remind its rider in this case. There are several "smart locks" for sale that allows remote lock/unlock through smartphone apps. However, it is not a good idea to completely get rid of keys because the limited battery life of smartphones can be annoying. Also, using a key is an alternate safety design that keeps the user aware of the lock.
 
 ### Record position when parking 
-Almost everyone has a hard time to remember where a car or a bike is parked. A record of parking position will be helpful in this situation.
+Almost everyone has a hard time to remember where a car or a bike is parked. A record of parking position will be helpful in this situation. There are already few products with this function. See the "Related Works" section.
 
-One of the possible way to realize this is using RF. By setting RF tags on these four parts, reader on U Lock can detect if these part are existing or missing.
-As tags should be small and convenient, we plan to use active reader - passive tags here, so that there's no need of electrical power for tags.
+##Implementation
 
-As the distance between reader(U-Lock) and tags(four parts) is approximate 10cm to 50 cm, RFID tags with frequency of 13.56MHZ are considered to be appropriate for our design. 
+RFID technology can be used to detect the existence of the parts. By setting unique RF tags onto these parts, the RF reader on U-Lock can detect if these part are removed.
+As tags should be invisible to thieves, we plan to use an active reader - passive tag implementation, so that there's no need of batteris for tags. The passive tags can be as small as a nickel and bendable.
 
-RF reader(Arduino) will be embedded in U-Lock, tags can be designed as reflective stripes installed on wheels and body.
+As the distance between reader(U-Lock) and tags(four parts) is approximate centimeter level, RFID tags with frequency of 13.56MHz(HF) are considered to be appropriate for our design. 
 
--------------------------
+RFID reader will be embedded in U-Lock, tags can be designed as reflective stripes installed on wheels and body.
 
 When we embed BLE inside the U-Lock, the bluetooth communication between U-Lock and smart phone will be shut down when we are leaving our bikes for a long distance. The lock can be designed to lock automatically when the bluetooth communication is over.
 
