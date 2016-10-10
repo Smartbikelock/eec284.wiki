@@ -25,6 +25,6 @@ Finish a prototype circuit with Arduino that demonstrates the basic functions de
 
 ## Related Products
 ###Linka Lock http://linkalock.com
-Automatically unlock when you are near the bike.
+Automatically unlock when you are near the bike. However, the lock doesn't lock the bike to any fixed structure like a rack or a traffic sign, so the bike can be easily stolen as a whole.
 ###Bitlock https://bitlock.co
-Created a key-less lock by using Bluetooth communication. Pretty like the technique used in ZipCar. More the one people can use their smartphones to unlock the bike.
+Created a key-less lock by using Bluetooth communication. Pretty like the technique used in ZipCar. More than one user can use smartphones to unlock the bike.
