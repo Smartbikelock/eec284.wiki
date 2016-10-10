@@ -29,3 +29,4 @@ Once bluetooth communication between the U-Lock and the smartphone is over, the 
 ###Linka Lock http://linkalock.com
 Automatically unlock when you are near the bike.
 ###Bitlock https://bitlock.co
+Created a key-less lock by using Bluetooth communication. Pretty like the technique used in ZipCar. More the one people can use their smartphones to unlock the bike.
