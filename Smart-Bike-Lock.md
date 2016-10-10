@@ -12,7 +12,7 @@ Since a U-Lock which locks the frame to a rack is usually hard to break, it can 
 When in a hurry, riders may forget to lock their bikes, which leaves thieves good chances. It will be great if the lock can remind its rider in this case. There are several "smart locks" for sale that allows remote lock/unlock through smartphone apps. However, it is not a good idea to completely get rid of keys because the limited battery life of smartphones can be annoying. Also, using a key is an alternate safety design that keeps the user aware of the lock.
 
 ### Record position when parking 
-Almost everyone has a hard time to remember where a car or a bike is parked. A record of parking position will be helpful in this situation. There are already few products with this function. See the "Related Products" section.
+Almost everyone has a hard time to remember where a car or a bike is parked. A record of parking position will be helpful in this situation. There are already few products with this function. See the "[Related Products](https://github.com/Smartbikelock/eec284/wiki/Smart-Bike-Lock#related-products)" section.
 
 ##Implementation
 
