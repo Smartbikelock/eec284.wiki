@@ -24,3 +24,8 @@ When we embed BLE inside the U-Lock, the bluetooth communication between U-Lock 
 After several classes, some students may confuse, where I parked my bike? A record of parking position will be helpful in this situation.
 
 Once bluetooth communication between the U-Lock and the smartphone is over, the last position of bike will be recorded by using the GPS data in the smartphone.
+
+## Related Works
+###Linka Lock http://linkalock.com
+Automatically unlock when you are near the bike.
+###Bitlock https://bitlock.co
