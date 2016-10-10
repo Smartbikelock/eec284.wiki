@@ -11,7 +11,12 @@ It will be helpful if somewhere can alert when one of these parts is missing.
 As the U Lock is unbreakable, we are considering to let U Lock alert when it can't detect the existence of other parts.
 One of the possible way to realize this is using RF. By setting RF tags on these four parts, reader on U Lock can detect if these part are existing or missing.
 
-As tags should be small and convenient, we plan to use active reader - passive tags here, so that there's no need   
+As tags should be small and convenient, we plan to use active reader - passive tags here, so that there's no need of electrical power for tags.
+
+As the distance between reader(U-Lock) and tags(four parts) is approximate 10cm to 50 cm, RFID tags with frequency of 13.56MHZ are considered to be appropriate for our design. 
+
 ## Auto-Lock when leaving 
+When we embed BLE inside the U-Lock, the bluetooth communication between U-Lock and smart phone will be shut down when we are leaving our bikes for a long distance. The lock can be designed to lock automatically when the bluetooth communication is over.
 
 ## Record position when parking 
+At the time of ending of bluetooth communication  
